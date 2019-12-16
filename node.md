@@ -1,16 +1,22 @@
-* This class represents a simple "Monom" of shape ax^b, where a is a real number and b is an integer (summed a none negative).
-* for full definition see: [Monom's definition - wikipedia.](https://en.wikipedia.org/wiki/Monomial )
-* The class implements function and support simple operations as: construction, value at x, derivative, add and multiply. 
+* This interface represents the set of operations applicable on a 
+* node (vertex) in a (directional) weighted graph.
 * @author: _YosefTwito_
 
 ***
 
-## _The Monom:_
-### Monom's parameters:
-1. Coefficient - a double that represent a.
-1. Power - an int that represent b.
+## _The node:_
+### node's parameters:
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
 
-### The functions of the Monom are:
+### The functions of the node are:
 
 Getters/Setters :
 1. to adjust an existing Monom.
