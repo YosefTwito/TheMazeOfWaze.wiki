@@ -1,4 +1,4 @@
-* This interface represents the set of operations applicable on a 
+* This class represents the set of operations applicable on a 
 * node (vertex) in a (directional) weighted graph.
 * @author: _YosefTwito_
 
