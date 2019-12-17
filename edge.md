@@ -6,29 +6,16 @@
 
 ## _The edge:_
 ### edge's parameters:
-1. 
-2. 
-3. 
-4. 
-5. 
+1. int src - the source-node of this edge.
+2. int dest - the destination-node of this edge
+3. int tag - assistant tag for functions.
+4. double weight - the weight of the edge.
+5. String info - save extra info (might be empty).
 
 ### The functions of the edge are:
 
 Getters/Setters :
-1. to adjust an existing edge.
+* to adjust an existing edge (src, edge and weight **cannot** be changed).
 
 Constructors:
-1. 
-2. 
-3. 
-
-Functions:
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
+* edge(int src, int dest, double w).
