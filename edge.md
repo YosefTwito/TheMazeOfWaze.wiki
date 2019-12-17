@@ -15,7 +15,7 @@
 ### The functions of the edge are:
 
 Getters/Setters :
-* to adjust an existing edge (src, edge and weight **cannot** be changed).
+* to adjust an existing edge (src, dest and weight **cannot** be changed).
 
 Constructors:
 * edge(int src, int dest, double w).
