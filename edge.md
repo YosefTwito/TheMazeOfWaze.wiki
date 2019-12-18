@@ -18,4 +18,5 @@ Getters/Setters :
 * to adjust an existing edge (src, dest and weight **cannot** be changed).
 
 Constructors:
-* edge(int src, int dest, double w).
+1. edge(int src, int dest, double w).
+2. edge(edge o).
