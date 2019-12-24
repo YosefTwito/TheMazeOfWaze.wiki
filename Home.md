@@ -2,6 +2,8 @@
 
 This project is about Directed Weighted Graphs. Developing a data Structure of it, creating nodes and edges, and handling them in Java. Including some useful functions (Computing shortest path between nodes, check if 2 nodes are connected and some more functions), and a GUI for the graph and for the algorithms.
 
+@authors _YosefTwito_ and _EldarTakach_
+
 ### Object's classes:
 
 * **[node](https://github.com/YosefTwito/TheMazeOfWaze/wiki/node):** This is one of the basic objects in my project, creating graph nodes and handling it.
@@ -14,6 +16,6 @@ This project is about Directed Weighted Graphs. Developing a data Structure of i
 
 * **[Graph_Algo](https://github.com/YosefTwito/TheMazeOfWaze/wiki/Graph_Algo):** This class has methods for the "regular" Graph Theory algorithms.
 
-### GUI class: 
+### GraphGui class: 
 
-* **[GUI](https://github.com/YosefTwito/TheMazeOfWaze/wiki/GUI):** This class make a gui window to represent a graph and use the **[Graph_Algo](https://github.com/YosefTwito/TheMazeOfWaze/wiki/Graph_Algo)** on live (use the methods and represent it on the gui window while it is still up).
+* **[GraphGui](https://github.com/YosefTwito/TheMazeOfWaze/wiki/GraphGui):** This class make a gui window to represent a graph and use the **[Graph_Algo](https://github.com/YosefTwito/TheMazeOfWaze/wiki/Graph_Algo)** on live (use the methods and represent it on the gui window while it is still up).
