@@ -9,7 +9,7 @@
 ### DGraph's parameters:
 
 1. HashMap<Integer, node_data> nodesMap - contain all the nodes in the graph.
-2. HashMap<Integer, HashMap<Integer,edge>> edgesMap - contain all the edges in the graph.
+2. HashMap<Integer, HashMap<Integer,edge_data>> edgesMap - contain all the edges in the graph.
 3. int edgesCounter.
 4. int MC (mode counter).
 
@@ -17,6 +17,7 @@
 
 Constructor:
 * DGraph().
+* DGraph(DGraph G)
 
 Methods:
 1. getNode(int key) - get a key and return the node with the given key.
