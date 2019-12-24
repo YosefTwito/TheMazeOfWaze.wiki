@@ -1,6 +1,6 @@
  * This class makes a gui window to represent a graph and use the Algorithms from class Graph_Algo on live.
  * (use the methods and represent it on the gui window while it is still up).
- * @author YosefTwito and EldarTakach
+* @authors _YosefTwito_ and _EldarTakach_
 ***
 
 ## _The GraphGui:_
