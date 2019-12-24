@@ -6,12 +6,12 @@
 ## _The Graph_Algo:_
 
 ### Graph_Algo's parameters:
-1. HashMap<Integer, node_data> nodeMap - contain all the nodes in the graph.
-2. ArrayList<edge> edges - contain all the edges in the graph.
+* DGraph gr.
 
 ### The functions of the Graph_Algo are:
 Constructor:
-* Graph_Algo(HashMap<Integer, node_data> nodeMap, ArrayList<edge> edges).
+* Graph_Algo().
+* Graph_Algo(DGraph g).
 
 Methods:
 1. init(graph g) - Init this set of algorithms on the parameter - g (kind of constructor).
