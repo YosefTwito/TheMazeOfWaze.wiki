@@ -1,6 +1,6 @@
 * This class represents the set of operations applicable on a 
 * node (vertex) in a (directional) weighted graph.
-* @author: _YosefTwito_
+* @authors _YosefTwito_ and _EldarTakach_
 
 ***
 
