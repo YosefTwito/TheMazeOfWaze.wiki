@@ -1,7 +1,7 @@
  * This interface represents a directional weighted graph.
  * The interface has a road-system or communication network in mind - and should support a large number of nodes (over 100,000).
  * The implementation is based on an efficient compact representation (fast run-time).
- * @author: _YosefTwito_
+* @authors _YosefTwito_ and _EldarTakach_
 
 ***
 
