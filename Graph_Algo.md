@@ -1,5 +1,5 @@
 * This class represents the "regular" Graph Theory algorithms.
-* @author: _YosefTwito_
+* @authors _YosefTwito_ and _EldarTakach_
 
 ***
 
