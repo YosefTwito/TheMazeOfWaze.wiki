@@ -6,7 +6,7 @@
 
 ## _The node:_
 ### node's parameters:
-1. int key - the number of the node (not necessarily sequential, **final**).
+1. int key - the number of the node (not necessarily sequential, once set - **final**).
 2. int tag - assistant tag for functions.
 3. double weight - to save the weight of the node.
 4. String info - save extra info (might be empty).
