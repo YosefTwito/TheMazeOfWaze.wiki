@@ -19,4 +19,4 @@ Getters/Setters :
 
 Constructors:
 1. edge(int src, int dest, double w).
-2. edge(edge o).
+2. edge(edge o). (copy, for some functions return value).
