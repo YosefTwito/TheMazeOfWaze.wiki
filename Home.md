@@ -1,6 +1,6 @@
 ## _Welcome to the TheMazeOfWaze Wiki !_
 
-This project is about Directed Weighted Graphs. Developing a data Structure of it, creating nodes and edges, and handling them in Java. Including some useful functions (Computing shortest path between nodes, check if 2 nodes are connected and some more functions), and a GUI for the graph and for the algorithms.
+This project is about Directed Weighted Graphs. Developing a data Structure of it, creating nodes and edges, and handling them in Java. Including some useful functions (Computing shortest path between nodes, check if the graph is connected and some more functions), and a GUI for the graph and for the algorithms.
 
 @authors _YosefTwito_ and _EldarTakach_
 
