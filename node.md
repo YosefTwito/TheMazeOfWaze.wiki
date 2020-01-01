@@ -20,5 +20,5 @@ Getters/Setters :
 Constructors:
 1. node() - empty constructor.
 2. node(node o). 
-3. node(Point3D location, double weight).
+3. node(Point3D location).
 
