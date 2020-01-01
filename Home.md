@@ -19,3 +19,5 @@ This project is about Directed Weighted Graphs. Developing a data Structure of i
 ### GraphGui class: 
 
 * **[GraphGui](https://github.com/YosefTwito/TheMazeOfWaze/wiki/GraphGui):** This class make a gui window to represent a graph and use the **[Graph_Algo](https://github.com/YosefTwito/TheMazeOfWaze/wiki/Graph_Algo)** on live (use the methods and represent it on the gui window while it is still up).
+
+![Untitled](https://user-images.githubusercontent.com/57401163/71642088-e9ffab80-2cae-11ea-84d3-90f7ee22cf15.png)
