@@ -14,6 +14,7 @@
 2. Init from File - to init a new graph from file.
 3. Save as File - to save the current graph to a file.
 4. Save as png - to save an image of our current graph.
+5. Draw new-Added Nodes - to repaint the graph and add new-added nodes or edges to the gui. 
 
 * Algo - A menu bar with some Graph_Algo's functions:
 1. Is it Connected ? - send a little gui window to tell you if the graph is connected or not.
